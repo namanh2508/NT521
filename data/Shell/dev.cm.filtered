@@ -1,0 +1,764 @@
+find ~/dir_data -type d -exec chmod a+xr,u+w {} \;
+chmod +x $(brew --prefix)/etc/bash_completion
+nl -s"^M${LOGFILE}>  "
+find . -mtime -7 \( '*.jpg' -o -name '*.png' \)
+yes | cp * /tmp
+yes '| COUNTRY' | sed $(wc -l < file)q | paste -d ' ' file -
+find . -type f -print0 | xargs -0 ./group.sed --separate
+rsync -avzru --delete-excluded /media/Incoming/music/ server:/media/10001/music/
+rsync -avz --ignore-existing /source folder/* user@remoteserver:/dstfolder/
+rsync -rvz --chmod=ugo=rwX -e ssh source destination
+find ./* | cpio -o > arch.cpio
+rsync -auve "ssh -p 2222" . me@localhost:/some/path
+rsync -av . server2::sharename/B
+find "$(pwd -P)" -type d \( -path '/path/to/dir1' -or -path '/path/to/dir2' \) -prune  -or -not \( -path '/path/to/file1' -or -path '/path/to/file2' \) -print0 | gnutar --null --no-recursion -czf archive.tar.gz --files-from -
+find ~/tmp -mtime 0 -exec du -ks {} \; | cut -f1
+checksum=`md5sum /etc/localtime | cut -d' ' -f1`
+find //path/to/source/Directory -type f -exec md5sum {} + | awk '{print $0}' > Output.txt
+ls -alR -I dev -I run -I sys -I tmp -I proc /path | md5sum -c /tmp/file
+echo -n 'exampleString' | md5sum
+md5sum "$ecriv"
+ipcs -mb | awk 'NR > 3 { print $7 }' | paste -sd+ | bc
+seq 10 | jq -s 'add'
+seq 10 | tr '[\n]' '+' | sed -e 's/+/ + /g' -e's/ + $/\n/' | xargs expr
+seq 10|jq -s add
+screen -D -m yourEvilProgram
+cd "$(grep DOWNLOAD $HOME/.config/user-dirs.dirs | cut -f 2 -d "=" | tr "\"" "\n" | tr -d "\n")"
+cd "$(grep DOWNLOAD $HOME/.config/user-dirs.dirs | cut -f 2 -d "=" | tr "\"" "\n")"
+cd $( ~/marker.sh go "$@" )
+find / -user edwarda -exec chgrp pubs "{}" \;
+sudo chgrp gpio /sys/class/gpio/export /sys/class/gpio/unexport
+chown root:specialusers dir1
+find . -user aluno1 -exec chown aluno2 {}
+find . -name "*.php" | pv --line-mode | xargs chmod 755
+bzip2 -t file.bz2
+od -t x2 -N 1000 $file | cut -c8- | egrep -m1 -q ' 0d| 0d|0d$'
+ssh host "test -e /path/to/file"
+mount | grep -q ~/mnt/sdc1
+mount | grep $(readlink -f /dev/disk/by-uuid/$UUID )
+mount | grep $(blkid -U '09b8f1ab-8d4b-4c5f-b395-40be09c090b0')
+find . -type f -name "*.php" -exec php -l {} \;
+chown $(stat -c%u:%g "$srcdir") "$dstdir"
+comm -23 <(ls) <(ls *Music*)
+gzip archive.tar
+find PATH_TO_FOLDER -maxdepth 1 -type f -exec bzip2 -zk {} \;
+gzip -k *cache.html
+head -n99999999 file1.txt file2.txt file3.txt
+paste -s -d' \n' input.txt
+yes ok | recalcitrant.php
+find -type f -name '*.au' | awk '{printf "%s %s\n",$0,$0".wav" }' | xargs sox
+find . -name '*.doc' | while read i; do antiword -i 1 "${i}" >"${i/doc/txt}" && rm "${i}"; done
+var1=`echo $var1 | tr '[A-Z]' '[a-z]'`
+head -c1024 /dev/urandom | xxd -p | tr -d $'\n'
+rsync -pr ./export /path/to/webroot
+rsync -a --relative /new/x/y/z/ user@remote:/pre_existing/dir/
+rsync -Rv src/prog.js images/icon.jpg /tmp/package/
+cp lib*.so ~/usr/gtest/lib
+pwd | xsel -i
+tar -c foo.sh | docker exec -i theDockerContainer /bin/tar -C /tmp -x
+rsync -e ssh file host:/directory/.
+find . -maxdepth 1 -type d -print0 | xargs -0 -I {} sh -c 'echo  $(find {} | wc -l) {}' | sort -n
+find . -name "*.c" -print0 | xargs -0 cat | wc -l
+find "$DIR_TO_CLEAN" -mtime +$DAYS_TO_SAVE | wc -l
+cat 'filename' | grep '[^ ]' | wc -l
+command | wc -l
+find . -name '*.php' | wc -l
+diff -U 0 file1 file2 | grep ^@ | wc -l
+comm -12 <(sort file1.txt) <(sort file2.txt) | wc -l
+find -name file1 | wc -l
+zcat *R1*.fastq.gz | wc -l
+find ./randfiles/ -type f | wc -l
+find teste2 -type f -iname "$srchfor"|wc -l
+git grep ^ | wc -l
+seq 1 1000 | split -l 1 -a 3 -d - file
+find . -cpio /dev/fd0 -print | tee /tmp/BACKUP.LOG
+tar -zcvf compressFileName.tar.gz folderToCompress
+tar -czf backup.tar.gz --exclude=PATTERN1 --exclude=PATTERN2 ... /path/to/backup
+tar cfvz --exclude='<dir1>' --exclude='<dir2>' target.tgz target_dir
+ssh -i keyfile.rsa -T -N -L 16379:localhost:6379 someuser@somehost
+(rsync -rcn --out-format="%n" old/ new/ && rsync -rcn --out-format="%n" new/ old/) | sort | uniq
+ssh-keygen -f ~/.ssh/apache-rsync
+ln -s "`pwd`" $1/link
+ln -s /lib/libc.so.6 /lib/libc.so.0
+sudo ln -s /usr/lib/jvm/java-7-oracle /usr/lib/jvm/default-java
+ln -s "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" ~/bin/subl
+ln -s target
+ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/
+mkdir -p $tempWork
+mkdir dir2
+find /path/with/files -type f -name "*txt*" -exec ln -s {} . ';'
+my_tmp_dir=$(mktemp -d --tmpdir=/tmp)
+f=`mktemp -p .`
+tempFile="$(mktemp "${TMPDIR:-/tmp/}$(basename "$0")-XXXXX")"
+mktemp /tmp/banana.XXXXXXXXXXXXXXXXXXXXXXX.mp3
+tdir="$(pwd)/$(mktemp -d)"
+find root -mindepth 2 -type d 2>/dev/null -exec rm -fR {} \;
+find /path/to/files* -mtime +2 -delete
+find . -name "*.$1" -delete;
+find . -inum $inum -exec rm {} \
+find . -name heapdump* -exec rm {} \ ;
+find . -name heapdump*|xargs rm
+find . -name "filename" -and -not -path "*/myfolder/filename" -delete
+find . -type f -name "*.txt" -delete
+find /tmp -name "*.tmp" -print0 | xargs -0 rm   find /tmp -name "*.tmp" -print0 | xargs -0 rm
+find $DBA/$ORACLE_SID/bdump/*.trc -mtime +7 -exec rm {} \;
+for h in $(seq 1006 1008 | tac); do history -d $h; done
+history -d "$1"
+bind '"\e[24~":"\C-k \C-upwd\n"'
+cat file.txt | perl -ne 's/foo/bar/g;' | less
+find . -type d -exec ls -algd {} \;
+find . -newer Nov -ls
+find . -size +10k -exec ls -lh {} \+
+find / -name 'Metallica*' -exec ls -l {} \;
+find . -iname "Articles.jpg" -exec ls -l {} \;
+find . -iname "Articles.jpg" -print0 | xargs -0 ls -l
+find . -type f -exec sh -c 'printf "%s %s \n" "$(ls -l $1)" "$(md5sum  $1)"' '' '{}' '{}' \; | awk '{$8=""; print $0}'
+find . -type f -exec sh -c 'printf "%s %s \n" "$(ls -l $1)" "$(md5sum $1)"' '' '{}' '{}' \;
+find / -regex ".*\.\(xls\|csv\)"
+find / -type f \( -name "*.xls" -o -name "*.csv" \) -exec ls -l {} \;
+find /etc -name "*.conf" -printf "%f accessed %AF %Ar, modified %TF %Tr\n"
+find . -maxdepth 1 -type f | xargs -I ‘{}’ sudo mv {} /directory1/directory2
+find . -maxdepth 1 -type d \( ! -name . \)
+find . ! -name "*.txt"
+find . | xargs grep -PL "\x00" | xargs grep -Pl "\x0c"
+find . -path './kt[0-9] '
+find -name met*
+find / -fstype nfs -print
+find /etc /srv \( -path /srv/tftp/pxelinux.cfg -o -path /etc/mtab \)  -prune -o -print
+find /home ! -group test
+find /home -not -group test
+find /home -perm /u=s
+find /usr/ -path "*local*"
+find . -path "./foo" -prune -o -path "./bar" -prune -o -type f -name "*.html"
+find /var/log -name "*.log" -print0
+find . -type f -size -10k
+find . -mmin 60 -type f
+find -type f -name "* *"
+find FOLDER1 -type f -print0
+find ${FOLDER} -type f ! -name \".*\" -mtime -${RETENTION}
+find /path/ -type f -daystart -mtime +0
+find ./ -name "*.sqlite" -printf '%Tc %p\n'
+find ~ -name "*.txt" — print -o -name ".*" — print
+find /tmp -name *.txt
+cat $(find src/js -type f -name "*.js" -printf "%d\t%p\n" | sort -n | sed -e "s|[0-9]*\t||")>min.js
+cat /boot/config-`uname -r`
+diff -r dir1 dir2
+diff -r dir1/ dir2/
+find . -type f -name \*.ext | xargs grep foo
+file utf8.txt
+yes 'c=(╱ ╲);printf ${c[RANDOM%2]}'|bash
+yes 'printf \\u$[2571+RANDOM%2]'|bash
+find /home/ -type f -size +512k -exec ls -lh {} \;
+find /home/ -type f -size 6579c -exec ls {} \;
+find . -name "*.txt" -exec ls -la {} \; -exec ./myScript.sh {} \;
+find . -name "*.c" -exec wc -l {} \;
+find . -name "*.c" -print | xargs wc -l
+find . -name "*.c" -print0 | xargs -0 wc -l
+find . -exec wc -l {} \;
+find . -name '*' | xargs wc -l
+tree -p -u -g -f
+find -name *.undo -print0 | du -hc --files0-from=-
+du -sb
+seq 1 10 | xargs -n1 -P2 bash -c 'i=$0; url="http://example.com/?page${i}.html"; curl -O -s $url'
+curl http://127.0.0.1:8000 -o index.html
+curl https://www.npmjs.com/install.sh | sh
+od -tx2 FILENAME
+mysqldump –add-drop-table –extended-insert –force –log-error=error.log -uUSER -pPASS OLD_DB_NAME | ssh -C user@newhost “mysql -uUSER -pPASS NEW_DB_NAME”
+echo `echo "Ho ho ho"` | od -c
+shopt -s autocd
+echo "* * * * * script" | crontab -
+find . -path "./dirtoexclude" -prune \     -o -exec java -jar config/yuicompressor-2.4.2.jar --type js '{}' -o '{}' \;
+find originals -name '*.jpg' | xargs -1 makeallsizes
+exec 1 2>&1 | tee ${LOG_FILE}
+ssh askapache 'nice -n 19 sh -c "( ( nohup chown -R ask:ask /www/askapache.com &>/dev/null ) & )"'
+watch ls
+echo "`hostname -i` file.txt" | xargs myscript.rb
+myscript.rb `hostname -i` file.txt
+exec /usr/bin/find "$@"
+export git=$(which git)
+tar -xzvf backup.tar.gz
+tar xpvf /path/to/my_archive.tar.xz -C /path/to/extract
+zcat Input.txt.gz | cut -d , -f 1 | sort | uniq -c
+kill -9 `cat save_pid.txt`
+crontab -u $user -l 2>/dev/null | grep -v '^#'
+egrep -v '^\s*#' /etc/launchd.conf | launchctl
+find . -name "*.NEF" -exec basename \{\} .NEF \; | xargs> -i sh -c 'dcraw -w -c $0.NEF | convert - -resize 25% $0.jpg'
+find . -name '*2011*' -print | xargs -n2 grep 'From: Ralph'
+find . -name *.rmv
+find . -iname "*.mov" -exec /path/to/myffmpeg.sh {} \;
+find . -mtime +7 -name "G*.html" -execdir  /path/to/script_7zipi {} +
+cd $(find . -name $1 | xargs dirname)
+find . -name '*.[ch]'
+find . -name \*.c -exec grep wait_event_interruptible {} +
+find . -name \*.c -exec grep wait_event_interruptible {} /dev/null \;
+find . -name \*.c -print | xargs grep wait_event_interruptible /dev/null
+find . -name \*.c -print0 | xargs -0 grep wait_event_interruptible /dev/null
+find . -iname '*.cgi' | xargs chmod 755
+find . -name '*.cgi' -print0 | xargs -0 chmod 755
+find /home/archive -type f -name "*.csv"  -mtime -2 -exec gzip -9f {} \;
+find . -name *.jpg | uniq -u
+find . -name \*.jpg -exec basename {} \; | uniq -u
+find . -iname "*.mov" -printf "%p %f\n"
+chmod 640 $(find . -name *.php)
+find . -name '*.py' -exec grep --color 'xrange' {} +
+find . -name '*.py' | xargs perl script.pl
+find . -name '*.rpm'
+find working -type f -name "*.srt" | head -1
+find -name '*.txt'
+find . -name '*.txt'
+find . -name *.txt -print
+find . -name \*.txt -exec chmod 666 {} \; -exec cp {} /dst/ \;
+for i in `find . | grep ".xml.bz2$"`; do find_graph -build_graph $i.graph $i; done
+mv $(find . -name "*shp*" -printf "%h\n" | uniq)/* ../shp_all/
+find -name "*text"
+find dir -name \*~ | xargs echo rm
+find -iname “*.c” -exec grep -l ‘main(‘ {} \; -a -exec cp {} test1/ \;
+find / -name "*.php"
+find  . -type f -name "*.txt" -exec mv {} `basename {} .html` .html \;
+find . -depth -name *.zip
+find . -depth -name '*.zip' -exec /usr/bin/unzip -n {} \;
+find /data -type f -perm 400 -print | xargs chmod 755
+find . -type f -perm 755
+find . -type f \( -iname “*.c” \) |grep -i “keyword”
+find parent -name dir*
+find /path/to/dir/ -mindepth 1 -maxdepth 1 -type d
+find /var/www/html/zip/data -type d -mtime +90 | uniq
+find /media/New\ Volume/bhajans -maxdepth 1 -type d | xargs -0 mkdir -p
+find /home -maxdepth 1 -type d
+find / -type d | wc -l
+find / -path /proc -prune -o -type d | wc -l
+find /somePath -type d -name ‘someNamePrefix*’ -mtime +10 -print | xargs rm -rf ;
+find .cache/chromium/Default/Cache/ -type d -print0 | du -h | grep '[0-9]\{3\}M' | cut -f2 | grep -v '^.$'
+find /home/username/tmp -type d -exec chmod 770 {} +
+find -type d exec chmod 775 {} +
+find -type d | xargs chmod 775
+find htdocs -type d -exec chmod 775 {} +
+find . -type d -name “DIRNAME” -exec rm -rf {} \;
+find /usr -name lib64 -type d|paste -s -d:
+find . -iname '*something*'
+find \( -size +100M -fprintf /root/big.txt '%-10s %p\n' \)
+find *
+find /folder/path/* -mmin +120 -delete
+find / -name document -print
+find / -user username -group groupname -name filename
+sudo find / -name "orm.properties"
+find ~ -user dave -print
+find . -name '*$VERSION*'
+find /home/baumerf/public_html/ -mmin -60 -not -name \*.log
+~/bin/find /non-existent/directory -name '*.plist' -print
+sudo find /var/www/some/subset -print0 | xargs -0 chown www-data:www-data
+find |wc -l
+find . -type f -exec stat -c "%s %N" {} \;
+find | xargs -i sh -c "echo {} {}"
+IFS=$'\n';for f in `find .`; do file=$(echo $f | tr [:blank:] '_'); [ -e $f ] && [ ! -e $file ] && mv "$f" $file;done;unset IFS
+find . -user john
+find . -name "*[1k]*"
+find . -regex filename-regex.\*\.html
+find /mnt/naspath -mtime 0  -name .snapshot -prune -o \( \! -name *~ -print0 \) | du --files0-from=- -hc | tail -n1 >> /tmp/size.log
+find -mindepth 10 -iname $TARGET
+find / \( -nogroup -o -noname \) -ls
+find /var/www/html/zip/data/*/*/*/*/* -type f -mtime +90
+find /var/www/html/zip/data/*/*/*/*/* -type f -mtime +90 -printf "%h\n" | sort | uniq
+find . -name ".*\.i"
+find . -size +10M -size -20M
+find . -size -1c -print
+find . ! -newer some_file
+find ./ -size +1000k
+find . — size +1000k -print
+find . -size +270M -size -300M
+find . -readable
+find . ( -name '*.bak' -o -name *.backup ) -type f -atime +30 -exec csh -c 'if ( -f $1:r ) rm $1' '{}' ;
+find / -cmin -60 | head
+find / -uid 1005 2>/dev/null
+find /path/to/dir -newermt yyyy-mm-dd ! -newermt yyyy-mm-dd -ls
+find Música/* | egrep -Z \/\\. | xargs -0 echo
+find ~ -mtime 1 -daystart
+find -name test2 -prune
+find /usr/ports/ -name Makefile -exec grep ^USE_RC_SUBR '{}' '+' | wc -l
+cat `find . -name aaa.txt`
+find -mtime +0 -mtime -1
+find . -group 10 -perm -2000 -print
+find -mtime 1
+find . -mtime 7
+find . -type f -mtime -1
+find . -type f -daystart -mtime $date_dif -exec copy_it.sh $verbose -s {} -t $to_dir \;
+find /home -group developer
+find /home/username/public_html/sites/default/files -type f -exec chmod 660 {} +
+sudo find /path/to/Dir -type f -print0 | xargs -0 sudo chmod 644
+find /path/to/dir -type f -exec chmod 644 {} +
+find /path/to/dir -type f -mtime -7 -print0 | xargs -0 ls -lt | head
+find /path/you/need -type f -exec md5sum {} \; > checksums.md5
+find . -type f -exec grep -i California {} \; -print | wc -l
+find . -type f -exec grep -n California {} \; -print | wc -l
+find . -type f -exec grep California {} \; -print | wc -l
+find -type f | xargs chmod 775
+find . -type f -exec chmod 775 {} +
+find . -maxdepth 1 -not -samefile /home/nez/file.txt
+find . -type f \! -iregex '.\|./.git' -exec perl -i'' -pe "s/$1/$upper2/gi" {} +
+find . -name '*' -exec file {} \; | grep -o -P '^.+: \w+ image'
+find /path/to/dir ! -perm 0644
+find /path/to/dir ! -perm 644
+sudo find foldername -type f -exec chmod 644 {} ";"
+find / -cmin -60 | head
+find . -name [ab]* -print
+find / -user lal -exec chown ravi {} \;
+find .  -type f -links +2 -exec ls -lrt {} \;
+find /usr/ports/ -name Makefile\* -mindepth 3 -maxdepth 3 -exec egrep "NOPORTDOCS|NOPORTEXAMPLES" '{}' '+' | wc -l
+find /usr/ports/ -name Makefile\* -exec grep `printf '\15'` -l '{}' '+' | wc -l
+find . -exec file {} \; | grep text | cut -d: -f1
+find -name "MyCProgram.c"
+find /usr -name "*.c"
+find /root/directory/to/search -name 'filename.*'
+find ./polkadots -name "image.pdf" -print0
+find . -name '*.java' -exec grep REGEX {} \;
+find /path/to/files -iname '*.jpg' -newer timestamp -exec mogrify -format pdf {} +; touch timestamp
+find -name '*.js' -not -path './node_modules/*' -not -path './vendor/*'
+find /students -type l -print 2> /dev/null
+find . -type l -daystart -mtime $date_dif -exec copy_it.sh $verbose -s {} -t $to_dir \;
+find /myDir -name "log*" -ctime +7 -exec bzip2 -zv {} \;
+find / -type c
+find / -readable
+find . -name 'orm*'
+find /path -name '*.pdf' -exec sh -c 'pdftotext "{}" - | grep --with-filename --label="{}" --color "your pattern"' \;
+find . -iname "*.pdf" -exec tar --append --file=somefile.tar {} \;
+find /dir/containing/unsigned -name '*.pdf' -print0
+find . -regex '.+\.php'
+pstree | grep php
+find . -type f -name '*.png'
+find / -readable
+find . -type f \( -exec grep -q '[[:space:]]' {} \; -o -print \)
+find /tmefndr/oravl01 -type f -newer /tmp/$$
+find /your/dir -type f -size +5M -exec du -h '{}' + | sort -hr
+find dir/ -type f -exec mv {} $(echo {}.fix | iconv -f UTF8 -t ASCII//TRANSLIT ) \;
+find ~/$folder -name "*@*" -type f
+find ~/$folder -name "*@*" -type f -print0
+find -maxdepth 1 -type d ! -name ".*"
+find "/proc/$pid/fd" -ignore_readdir_race -lname "$save_path/sess_\*" -exec touch -c {}
+find /usr -type l
+find /path/to/dir -type l -exec sh -c 'cp --remove-destination "$(readlink "{}")" "{}"' \;
+find . -path "./sk" -prune -o -name "*.txt" -print
+find "/tmp/1/" -iname "*.txt" | sed 's/[0-9A-Za-z]*\.txt//g
+find . -maxdepth 1 -name '*Music*' -prune -o -print0 | xargs -0 -i cp {} dest/
+du -hs /path/to/directory
+find . -type f -exec ls -s {} \; |sort -n -r |head
+find . -name “core” -exec rm -f {} \;
+find /home/vmail/ -type d -path "*/*/Maildir/.LearnAsSpam/new" -exec sh -c '(cd {} && mv ./* ../../.Junk/new)' ';'
+find /users/al -name Cookbook -type d
+find . -exec sh -c 'echo {} | grep -qi /projects/insanewebproject[^/]*$' \; -print
+find -maxdepth 0
+find -prune
+find . -mtime -1 -type f
+find . -mtime -1 -type f
+find . -iname '*blah*' -mtime -2
+find esofthub esoft -name "*test*" -type f -ls
+find . -type f -print0 | egrep -iazZ '(\.txt|\.html?)$' | grep -vazZ 'index.html' | xargs -n 1 -0 grep -c -Hi elevator | egrep -v ':[0123]$'
+find -name '*.ISOLATE.quantifier.txt' -maxdepth 1 -exec mv {} ISOLATE/ +
+find ./ | grep "sub"
+find ./ -name "blabla" -exec wc -l {} ;
+find / -ctime -50
+find / -mmin +90
+find / -nogroup
+find . -name "*.ext"
+du -b FILE
+find -nouser
+find [directory] -name "pattern_to_exclude" -prune -o -name "another_pattern_to_exclude" -prune -o -name "pattern_to_INCLUDE" -print0 | xargs -0 -I FILENAME grep -IR "pattern" FILENAME
+find / -name grub.conf 2>/dev/null
+find ~/Desktop -name “*.jpg” -o -name “*.gif” -o -name “*.png” -print0 | xargs -0 mv –target-directory ~/Pictures
+find -type f -printf '%T+ %p\n' | sort | head -n 1
+find . -type f -print0 | xargs -0 ls -ltr | head -n 1
+find . -type 'd' | grep -v "NameToExclude" | xargs rmdir
+find /dir/to/search/ -type f -name 'expression -or expression' -print
+shopt -p | grep checkjobs
+find . -name "*.sql" -print0 -type f | xargs -0 grep "expression"
+find . \( -name "*.php" -o -name "*.html" \) -print0 | xargs -0 grep -Hin "joomla"
+find . -type f -name "*.php" -exec grep --with-filename "eval(\|exec(\|base64_decode(" {} \;
+find -type f -print0 | xargs -0 grep -l `printf '^\xef\xbb\xbf'` | sed 's/^/found BOM in: /'
+readlink -f $(which lshw)
+sudo ln -f "findpdftext" /usr/local/bin
+ln -f secret_file.txt non_secret_file.txt
+ln -sfn newDir currentDir
+ssh -t remotehost "sudo <cmd>"
+column -t -s '' list-of-entries.txt
+basename $0
+basename -- $0
+fg
+fg 1
+find . -mtime -1 | xargs tar --no-recursion -czf myfile.tgz
+host $(uname -n) | grep "address" | grep -v "IPv6" | head -n 1 | awk '{print $4}'
+header="$(curl -sI "$1" | tr -d '\r')"
+grep ^Q File1.txt | cut -d= -f2- | sort | comm -23 - <(sort File2.txt)
+date +%Y-%m-%d
+groups $USERNAME | cut -d\  -f 1
+tmux set -g history-limit 10000
+tmux set-option -g history-limit 10000
+cd /tmp
+brew install git bash-completion
+join -1 2 -2 1 -a1 <(cat -n file1.txt | sort -k2,2) <(sort file2.txt) | sort -k2 | cut --complement -d" " -f2
+echo $path | rev | cut -d'/' -f-3 | rev
+kill `jobs -lp`
+cat -n text.txt | join -o2.2 lines.txt -
+find /home/user/Desktop -name '*.pdf' -o -name '*.txt' -o -name '*.bmp'
+find . -type f -name '*.txt' -exec egrep -l pattern {} \;
+find . -name "*.jpg" -exec ls {} \;
+find . -name "*.jpg" -print0 | xargs -0 ls
+sudo env |grep USER
+env | grep '^\(GOBIN\|PATH=\)'
+find . -ls
+find | perl -lne 'print quotemeta' | xargs ls -d
+ls `pwd`/*
+find -newermt "mar 03, 2010" -ls
+find -newermt yesterday -ls
+find ~
+find $(pwd)/ -type f
+find . -maxdepth 1 -type f -name '.*' -printf '%f\0'
+find . -type f -print0 | xargs -0 -n 1
+find ! -path "dir1" ! -path "dir2" -type f
+find dir -not \( -path "dir1" -o -path "dir2" -prune \) -type f
+find dir -not \( -path "dir1" -prune \) -not \( -path "dir2" -prune \) -type f
+find  /var -path */l??/samba*
+find . -iname "*.jar" | xargs -n1 zipinfo
+find . -iname "*.jar" | xargs zipinfo
+find . -name "*.jar" -exec zipinfo {} \;
+sort <(ls one) <(ls two) | uniq -d
+find | xargs -I {} bash -c '(([[ -f "{}" ]] && grep -l "my key phrase" "{}") || ([[ "{}" =~ "my key phrase" ]] && echo {}))'
+find `pwd` -name "accepted_hits.bam" | xargs -i echo somecommand {}
+find . -type f -exec ls -s {} \; | sort -n -r
+yum list installed  --disablerepo="*" --enablerepo="fedora*"
+find . -type f -not -name '.*' -mtime +500 -exec ls {} \;
+screen -r
+find $directory -type l
+find . \( -name '*.txt'  -mtime +5 -o -name '*.html' \) -print0
+getent group <groupname> | cut -d: -f4 |  tr ',' '\n'
+find . -name '*.txt
+ssh -i ./middle_id.pem -R 22:localhost:2222 middleuser@middle.example.org
+ssh -i ~/path/mykeypair.pem ubuntu@ec2-XX-XXX-XXX-XXX.us-west-2.compute.amazonaws.com
+ssh -X whoever@whatever.com
+find . -name "*.sh" -exec ls -ld {} \;
+find / -maxdepth 2 -name testfile.txt
+find . -perm -070 -print
+mkdir -p $(seq -f "weekly.%.0f" 0 $WEEKS_TO_SAVE)
+cp -r dir1/ ~/Pictures/
+su - jetty cp file1 file2
+cat folder_list.txt | xargs mkdir
+mkdir -p x/p/q
+dig stackoverflow.com
+cat filename | python -c"from fileinput import input; print sum(map(int, input()))"
+cat filname | lua -e "sum = 0;for i in io.lines() do sum=sum+i end print(sum)"
+sort -m *.txt | split -d -l 1000000 - output
+join -t, -o 1.2,2.2,2.3 -a 1 -e 'no-match' - <(sort file1.txt)
+paste -s -d","
+mount /dev/shm
+mount -t linprocfs none /proc
+mount -t smbfs -o soft //username@server/share /users/username/smb/share
+mv -f file.txt /var/lib/docker/aufs/mnt/$CONTAINER_ID/rootfs/root/file.txt
+sudo mv phantomjs-1.8.1-linux-x86_64.tar.bz2 /usr/local/share/.
+find /foo/bar -name '*.mp4' -exec mv -t /some/path {} +
+find /foo/bar -name '*.mp4' -print0 | xargs -0 mv -t /some/path {}
+find sourceDir -mindepth 1 -type d  -exec mv -t destDir "{}"  \+
+find sourceDir -mindepth 1 -type d  -print0 | xargs -0 mv --target-directory=destDir
+cat $i | xargs mv -t dir.$count
+nl
+cat files | sort -t- -k2,2 -n
+sort -n -k 2
+find . -type f -iname "*.png" -print0 | xargs -I {} -0 optipng -o5 -quiet -keep -preserve -log optipng.log "{}"
+basename /EBF/DirectiveFiles/data_report_PD_import_script_ABF1_6
+paste -d ' ' file <(rev file)
+yes | execute_command
+find downloads  -iname "*.gif"
+find / -iname TeSt123.txt
+for f in *; do [[ -f "$f" ]] && mv "$f" "unix_$f"; done
+curl "url" | tac | tac | grep -qs foo
+echo -n *Checking Partition Permission* Hostname=$(hostname) LastChecked=$(date)
+echo "Cannot acquire lock - already locked by $(cat "$lockfile")"
+echo -en '111 22 3\n4 555 66\n' | tr ' ' '\t'
+find "$root" -name ".[a-z]*" -prune -o -type d -printf '%p:'
+tree | tail -1
+printf Aa | od -t x1
+find . | sort -f | uniq -i -d
+diff -q /dir1 /dir2|cut -f2 -d' '
+diff -dbU0 a b | tail -n +4 | grep ^- | cut -c2-
+echo $filename | egrep -o '[[:digit:]]{5}' | head -n1
+dig @ns1.newnameserver domain. a
+find . -type f -path '*/.svn*' -prune -o -print | perl -ne 'print $1 if m/\.([^.\/]+)$/' | sort -u
+find `pwd` -maxdepth 1
+readlink -f YOUR_PATH
+echo "He likes cats, really?" | fold -w1 | sort -u
+find /usr/src -not \( -name "*,v" -o -name ".*,v" \) '{}' \; -print
+find -mindepth 1 -maxdepth 1 -type d | cut -c 3- | sort -k1n | tail -n 1 | xargs -r echo rm -r
+tail -f file | stdbuf -o0 grep my_pattern
+yes $1 | head -$number
+ping -c 5 google.com | grep "round-trip" | cut -f 5 -d "/"
+cal
+echo "$b" | grep --only-matching "[$a]" | xargs | tr --delete ' '
+echo "$(comm -12 <(echo "$a" | fold -w1 | sort | uniq) <(echo "$b" | fold -w1 | sort | uniq) | tr -d '\n')"
+comm -12  <(ls one) <(ls two)
+gunzip -l file.zip
+tail -n +2 "$FILE"
+cat -vet a
+grep -ao "[/\\]" /dev/urandom|tr -d \\n
+find -maxdepth 0
+find -mindepth 0 -maxdepth 0
+find -prune
+set -o
+echo `date` `hostname`
+$(dirname $0)
+`dirname $0`
+echo -n "Hello" | od -A n -t x1
+paste -sd',,\n' file
+find -printf "%y %i %prn"
+echo "$FILE" | cut -d'.' --complement -f2-
+echo "$FILE"|rev|cut -d"." -f3-|rev
+cat `which java` | file -
+file `which file`
+which file | file -f -
+file `which python`
+od --read-bytes=2 my_driver
+git log --pretty=format: --name-only | grep .cs$ | sort | uniq -c | sort -rg | head -20
+ls $PWD/cat.wav
+which gradle
+which lshw
+cat files.txt | xargs du -c | tail -1
+groups el                                     //see that el is part of www-data
+w -h $euids
+history 10 | cut -c 8-
+tail -1 $file1 | tee -a $file2
+ldd /bin/* /usr/bin/* | sed -e '/^[^\t]/ d; s/^\t\(.* => \)\?\([^ ]*\) (.*/\2/g' | sort | uniq -c
+find . -type f -exec grep -il confirm {} \;
+dig @"127.0.0.1"  _etcd-client._tcp. SRV
+echo MYVAR | grep -oE '/[^/]+:' | cut -c2- | rev | cut -c2- | rev
+ls -d -1 $PWD/**/*/* | cat -n
+find $DIR -name "*.txt" -exec wc -l {} \;
+echo this dir: `dirname $BASH_SOURCE`
+find . -name SCCS -prune -o -print
+ping -c 5 -q $host | grep -oP '\d+(?=% packet loss)'
+watch -n1 'ps x -o "%p %r %c" | grep "test" '
+readlink /dev/disk/by-uuid/b928a862-6b3c-45a8-82fe-8f1db2863be3
+echo "<line>" | cut -d ";" -f 2
+tr -s ' ' | cut -d ' ' -f 2
+echo "0 1 * * * /root/test.sh" | tee -a /var/spool/cron/root
+grep -r "texthere" .
+who |grep -i admin |cut -c10-20
+who -b
+date +"%T"
+rgrep . | wc -l
+comm -23 <(sort file1) <(sort file2)|grep -f - file1
+diff -q <(sort set1) <(sort set2)
+diff -qr /tmp/dir1/ /tmp/dir2/
+find . -prune
+grep -q "tar archive" <<<$filetype
+od -A n -N 2 -t u2 /dev/urandom
+read -s ENTERED_PASSWORD
+read -p "$1 ([y]es or [N]o): "
+read -s foobar
+read -p "$1 " yn
+read -t 10
+read -p "Continue (y/n)?" choice
+read line
+IFS=$'\n' read -d '' -ra files < <(find /foo -name "*.txt")
+read sh_lock_lastPID < $sh_lock_file
+rsync -nvraL test/a/ test/dest --exclude=/b/c/d
+sudo chown $(whoami):$(whoami) /usr/local/rvm/gems/ruby-2.0.0-p481/ -R
+chown -R your_user_name.your_user_name 775 /workspace
+chown -R tomcat7:tomcat7 webapps temp logs work conf
+sudo chown -R  $USER:$GROUP /var/log/cassandra
+chown -R ${JBOSS_USER}: $JBOSS_LOG_DIR
+rsync -rvv *.txt user@remote.machine:/tmp/newdir/
+rsync -rvv --recursive /path/to/data/myappdata user@host:/remote/path/to/data/newdirname
+scp -r A D anotherhost:/path/to/target/directory
+cp -Rvn /source/path/* /destination/path/
+find /data/bin/test -type d -mtime +10 -name "[0-9]*" -exec rm -rf {} \;
+find /data/bin/test -type d -mtime +10 -name '[0-9]*' -print | xargs rm -rf ;
+find / -type f | xargs grep 'text-to-find-here'
+find . -depth -type f -not -name *.itp -and -not -name *ane.gro -and -not -name *.top -exec rm '{}' +
+grep -rnw `pwd` -e "pattern"
+find . -type f -exec bzip2 {} +
+grep -r -H "text string to search” directory-path
+grep --include="*.xxx" -nRHI "my Text to grep" *
+find . -type f -regex ".*\.\(py\|py\.server\)"
+find . \( -name "*.py" -o -name "*.py.server" \)
+find X -depth -type d -exec rmdir {} \;
+find . | grep -E "(__pycache__|\.pyc|\.pyo$)" | xargs rm -rf
+find . -name "*_test.rb" | xargs -P 4 rename s/_test/_spec/
+find . -exec file {} \;
+sudo setfacl -R -m u:www-data:rwx -m u:`whoami`:rwx app/cache app/logs
+bunzip2 -c compressedfile.bz2 | yourfilterprogram
+mount /mnt/mountpoint -oremount,rw
+mount -o rw,remount -t rfs /dev/stl12 /system
+mount -o ro,remount -t yaffs2 /dev/block/mtdblk4 /system
+mount --bind olddir newdir
+find /home/u20806/public_html -maxdepth 1 -mmin +5 -type f -name "*.txt" ! -name "robots.txt" -delete
+find /home/u20806/public_html -name "robots.txt" -o -maxdepth 1 -mmin +5 -type f -name "*.txt" -delete
+find . -name '*.gz' -type f -printf '"%p"\n' | xargs rm -f
+find /home/luser -type f -name '*.mpg' -exec rm -f {} \;
+find /home/luser -type f -name '*.mpg' -print0 | xargs -0 rm -f
+find /home/luser -type f -name '*.mpg' | tr "\n" "\000" | xargs -0 rm -f
+find /home/luser -type f -name '*.mpg' | xargs rm -f
+find /home/luser -type f -name ‘*.mpg’ | parallel rm -f
+find temp/images/ -type f -iname Thumbs.db | while read FILE ; do rm "${FILE}" ; done
+find /path/to/the/folder -depth -type d -print0 | xargs -0 rmdir
+find . -newer first -not -newer last -type d -print0 |  xargs -0 rmdir
+find -type d -exec rmdir --ignore-fail-on-non-empty {} + ;
+rmdir --ignore-fail-on-non-empty $newBaseDir/Data/NewDataCopy
+find -regex '^.*/[A-Za-z]+-[0-9]+x[0-9]+\.[A-Za-z]+$' | xargs echo rm -f
+ssh-keygen -f "/root/.ssh/known_hosts" -R gitlab.site.org
+echo $path | rev | cut -d'/' -f4- | rev
+head -$(gcalctool -s $(cat file | wc -l)-N) file.txt
+head --lines=-N file.txt
+./series.bc | tr -d '\n' | sed 's.\\..g'
+grep -v "pattern" filename > filename2; mv filename2 filename
+DIR_PATH=`readlink -f "${the_stuff_you_test}"`
+ls folder/*.html | xargs -I {} sh -c 'mv $1 folder/`basename $1 .html`.txt' - {}
+find temp/large -iname "*.jpg" -printf 'mv %p %p\n' | sed 's/\.jpg$/_LRG\.jpg/' | while read l; do eval $l; done
+find . -type f -exec bash -c 'for f do d=${f%/*} b=${f##*/} nb=${b//[^A-Za-z0-9._-]/_}; [[ $b = "$nb" ]] || echo mv "$f" "$d/$nb"; done' _ {} +
+df -k /tmp | tail -1 | tr -s ' ' | cut -d' ' -f4
+echo -e "length(FOO_NO_EXTERNAL_SPACE)==$(echo -ne "${FOO_NO_EXTERNAL_SPACE}" | wc -m)"
+{ time sleep 1 ; } 2> time.txt
+df --total | tail -n 1
+find . -type d -printf '%d:%p\n' | sort -n | tail -1
+cat ${TMP}/${SCRIPT_NAME}.kb|sort -rh;
+output=$(echo $input | fold -w4 | tac | tr -d \\n)
+sudo -u username2 -H sh -c "cd /home/$USERNAME/$PROJECT; svn update"
+/usr/bin/sudo -u `whoami` `which program`
+sudo su elasticsearch -c './bin/elasticsearch -d --default.path.conf=/etc/elasticsearch'
+node -pe 'JSON.parse(process.argv[1]).foo' "$(cat foobar.json)"
+\time -f "%E real,%U user,%s sys" ls -Fs
+command time -f "%E real,%U user,%s sys" ls -Fs
+su oracle -c "/home/oracle/database/runInstaller" &
+cat $2 | grep -v "#" | ssh -t $1 $INTERPRETER
+nohup sh -c 'for i in mydir/*.fasta; do ./myscript.sh "$i"; done >output.txt' &
+find /path -name 'pattern' -exec bash -c 'somebashstatement "$1"' -- {} \;
+var=( $(whoami && stat -c %i "/home") )
+myvariable=$(whoami)
+bar=$(cat foo.txt | { read bat;echo $bat;})
+THIS=`readlink -f "${BASH_SOURCE[0]}" 2>/dev/null||echo $0`
+find . -type f -name "*.html" > html_files.txt
+find . -type d -mtime 14 -printf "%P\n" > deploy.txt
+find . -type d -mtime 14 | sed -e 's,^\./,,' > deploy.txt
+find /Path -name "file_name*" | grep "bar"
+find /Path/bar* -name "file_name*"
+find /path/to/dir -name \*.c
+find /tmp -size -100c
+find . -name "*.c" -exec grep -i "keyword" {} ";"
+files=`find .`
+find . -name test -prune -o -regex ".*/my.*p.$"
+find . -name \*.sql
+find \( -name 'messages.*' ! -path "*/.svn/*" ! -path "*/CVS/*" \) -exec grep -Iw uint {} +
+find . type -f -atime -2
+find . type -f -ctime 2
+find . type -f -ctime +2
+find . type -f -mtime -2
+find . -type f -regex ".*\.\(jpg\|jpeg\|gif\|png\|JPG\|JPEG\|GIF\|PNG\)"
+find .  -perm 775 -print
+find . -name *.php -ctime -14
+find . -name omit-directory -prune -o -type f
+find . -name omit-directory -prune -o -type f  -print
+find . \( -name omit-directory -prune -o -type f \) -print
+find . \( -name omit-directory -prune \) -o \( -type f -print \)
+find . -type f -ctime $FTIME
+find -type f -regex ".*/.*\.\(shtml\|css\)"
+find . -type f \( -name "*.shtml" -o -name "*.css" \) -print
+find . -type f \( -name "*.shtml" -or -name "*.css" \)
+find . -type f | egrep '\.(shtml|css)$'
+zcat filename.gz | grep -i user-user
+find "${backuppath}" -mtime -10 > file.list
+find -d MyApp.app -name Headers -type d -exec rm -rf {} +
+find -d MyApp.app -name Headers -type d -print0 | xargs -0 rm -rf
+find /tmp /var/tmp -iname "testfile.txt"
+find / -name "*.old" -delete
+find / -name "*.old" -exec /bin/rm {} \
+find / -name jan92.rpt -print
+grep ^$GROUP /etc/group | grep -o '[^:]*$' | tr ',' '\n'
+find $DIR -type f -exec grep $SEARCH /dev/null {} \; | wc --bytes
+find / -name ‘*.*’ -exec grep -il “foobar” {} \;
+find . -iname "$srch1*" -exec grep "It took" {} \; -print |sed -r 'N;s/(.*)\n(.*)/\2 \1/' > temp1
+cd "$(find . -name Subscription.java -printf '%h\n')"
+find /opt/chromium/src -wholename '*/.svn' -prune -o -type f -regex ".*\.\(c\|cc\|h\|js\)" -print > CSRC.LST
+find . -type d -execdir sh -c 'printf "%s/%s\n" "$PWD" "$0"' {} \;
+find . -ipath '*sitesearch*' -ipath '*demo*'
+find . -iregex '.*sitesearch.*' -iregex '.*demo.*'
+find . | grep -i demo | grep -i sitesearch
+find /home/mywebsite -type f -name "*.php" -ctime -30
+find folder -type f -print0 | xargs -0 file --media-type | egrep 'image|video' | cut -f1 -d : | tr '\n' '\0'
+find /home/calvin/ -name “*.txt” > /tmp/search.log
+find . -print|grep ?i dbmspool.sql
+grep ERROR $(find . -type f -name 'btree*.c')
+find / -name 'program.c' 2>errors.txt
+find / -iname '*.txt'
+find var/log/ -iname anaconda.*
+find var/log -print0 -iname 'anaconda.*' | tar -cvf somefile.tar -T -
+find . -iname "WSFY321.c"
+find . -path ./proc -prune -or -path ./sys -prune -or -path ./run -prune  -or -iname '*start*' -print
+ls | grep android | nl
+find . -name '.?*' -prune
+find . -name photoA.jpg photoB.jpg photoC.jpg
+find . -name "*.c" -print | xargs grep "main("
+find . -type f -name "*.c" -print -exec grep -s "main(" {} \;
+find . -path ./.git -prune -o -not -name '*git*' -print |grep git
+cd /nfs/office/ &&  find . -name 'file.txt' | sed -r 's|(\./([^/]*/)?).*|\1|'
+find ~/ -atime +10
+find ~ -daystart -type f -mtime 1
+find . -atime +7 -print
+find . -name myletter.doc -print
+find /mydir | xargs -I{} basename {}
+find directory_name -type f -print0 | xargs -0 grep -li word
+find / -type d -name "needle"
+find /usr -name "Chapter*" -type f
+find xargstest/ -name 'file??'
+ping -W 1 -c 1 10.0.0.$i | grep 'from' &
+kill -9 $(lsof -t -i:8080)
+screen -r user -X stuff "spawn daemon$(printf \\r)"
+echo "* * * * * touch $(pwd)/washere1" | crontab
+alias cleanup='rm -Rf `pwd`/{foo,bar,baz}'
+alias unsetvar='source /your/path/to/the/script/unsetvar'
+alias 12np='ssh mydomain\\stephencheng@userxyz@host.com'
+alias -s py=$EDITOR
+touch -t 200510071138 old_file.dat
+me=`basename "$0"`
+me=`basename -- "$0"`
+r="$(uname -r)"
+date -d tomorrow+2days-10minutes
+date -ud@0
+find . -type f -name "*.php" -exec wc -l {} +;
+shopt -o extglob
+shopt compat31
+ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+read -rsp $'Press enter to continue...\n'
+read -n1 -s
+sleep 500
+sort -u -t, -k1,1 file
+find -type d -printf '%T+ %p\n' | sort
+finger | sort -u
+split -b 500M -d -a 4 INPUT_FILE_NAME input.part.
+split -l 600 list.txt
+cat afile | split -l 2 --filter='bzip2 > "$FILE.bz2"'
+REL_DIR="$(ssh -t localhost "$heredoc")"
+nohup vlc -I dummy --quiet ~/mp3_directory/* &
+read -N $BUFSIZE buffer
+brew link --overwrite python
+find / -name '#*' -atime +7 -print | xargs rm
+unset GNUPLOT_DRIVER_DIR
+unset `env | awk -F= '/^\w/ {print $1}' | xargs`
+unset $(/usr/bin/env | /usr/bin/cut -d = -f 1 | /usr/bin/xargs)
+unset `env | awk -F= '/^\w/ {print $1}' | xargs`
+sudo yum update --skip-broken
+touch -t `date +%m%d0000` /tmp/$$
+find . -print -exec touch {} \;
+find /your/dir -type f -exec touch {} +
+top -p "$(pgrep --newest ProgramName)"
+top -p "$(pgrep ProgramName | head -n 1)"
+top -p $(ps aux | awk '/ProgramName/ && ! /awk/ { print $2; exit; }')
+top -b -p `pidof a.out`
+command $(zcat input1.txt.gz) $(zcat input2.txt)
+source <(metaflac --show-tag ARTIST myfile.flac)
+view /boot/config-$(uname -r)
+cat blah.gz | gunzip | some_command
+gunzip -c blah.gz | some_command
+bzip2 -kv */*/*/*/*/*
+echo "error" | tee
+echo "hello world" | tee >(wc)
+seq 1 10 | sort -R | tee /tmp/lst |cat <(cat /tmp/lst) <(echo '-------') **...**
+comm -12 <(cut -d " " -f 3 file1.sorted | uniq) <(cut -d " " -f 3 file2.sorted | uniq) > common_values.field
+update-client 2>&1 | tee my.log
+command_that_writes_to_stdout | tee >(command_that_reads_from_stdin)
+progam.sh 2>&1 | tee -a log
+someCommand 2>&1 | tee -a someFile

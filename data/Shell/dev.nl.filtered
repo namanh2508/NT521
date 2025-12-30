@@ -1,0 +1,764 @@
+Add the execute and read permission for all and the write permission for the user to the dir_data directory and all of its sub-directories.
+Adds execution permissions on a script ./etc/bash_completion within Homebrew home folder path.
+Add prefix like number and "^M${LOGFILE}> " to every non-blank line received on standard input
+all .jpg or .png images modified in the past week
+Answer "y" to all "Are you sure?" prompts from command "cp * /tmp"
+Append " | COUNTRY" to every line in "file"
+Apply script ./group.sed with option --separate to all regular files of the current directory tree
+Archive "/media/Incoming/music/" to "/media/10001/music/" on host "server" and skip files that are newer in the destination, delete any files in the destination not in the source, and compress data during transmission
+Archive "/source" and all files under "folder/" to "/dstfolder/" on host "remoteserver" as user "user" without copying files that already exist
+Archive "source" to "destination" via ssh with "rwX" permissions
+Archive all non-hidden files in the current directory and its sub-directories in the file arch.cpio
+Archive current directory to "/some/path" on localhost, using ssh to authentify as user "me", only update files that are newer in the source directory.
+Archive directory "." to "server2::sharename/B"
+Archive present working directory excluding several files and directories
+calculate the disk usage for all the files which have been modified in the last 24 hours in ~/tmp folder and display the file sizes
+Calculate md5 checksum of '/etc/localtime' and save the first space separated part in variable 'checksum'
+Calculate the MD5 checksums of all files from directory tree //path/to/source/Directory and save them as Output.txt
+Calculate md5 checksum of the list of all files/dirs in /path recursively including dot files and excluding the patterns 'run', 'sys', 'tmp' and 'proc', then check the checksum against the checksum saved in /tmp/file
+Calculate the md5 sum of "exampleString"
+Calculate md5 sum of file $ecriv
+Calculate the sum of the 7th column of "ipcs -mb"
+Calculate the sum of all the numbers from 1 to 10
+Calculate the sum of all the numbers from 1 to 10
+Calculate the sum of all the numbers from 1 to 10
+Catch output from a script printing to /dev/tty
+Change directory to the download directory specified in the current user's user-dirs.dirs file
+Change directory to the download directory specified in the current user's user-dirs.dirs file
+Change directory to the output of command '~/marker.sh go "$@"'
+change the group of all the files which belong to the user edwarda to pubs
+Changes group ownership of /sys/class/gpio/export and /sys/class/gpio/unexport to 'gpio'.
+Change the owner to "root" and group to "specialusers" of "dir1"
+Change the ownership of all aluno1's files in the current directory and below to aluno2
+Change permissions of all files ending ".php" under the current directory to 755 with a progress bar based on lines
+Checks compressed file integrity.
+Check if "$file" contains DOS line endings
+Check if "/path/to/file" exists on remote host "host"
+Check if "~/mnt/sdc1" is mounted
+Check if a drive with UUID "$UUID" is mounted
+Check if a drive with UUID "09b8f1ab-8d4b-4c5f-b395-40be09c090b0" is mounted
+Check the syntax of all PHP files under the current directory
+Clone the permissions of "$srcdir" to "$dstdir"
+Compares two listings 'ls' and 'ls *Music*', showing only strings that unique for first listing.
+Compress "archive.tar"
+Compresses all files in the directory 'PATH_TO_FOLDER' without recursion and keeps uncompressed files from deletion.
+Compress every file in the current directory that matches "*cache.html" and keep the original file
+concatenates file1.txt, file2.txt, and file3.txt with the filenames printed at the beginning of file contents
+Concatenate with a space every other line in "input.txt"
+Continuously send "ok" plus newline to the program "recalcitrant.php"
+Convert *.au files to *.wav files using `sox'
+Convert *.doc files in the current directory tree to the .txt format and remove the original files
+Convert the contents of 'var1' variable to lowercase
+Convert the first 1024 bytes of "/dev/urandom" to a string of hexadecimal bytes
+Copy "./export" recursively to "/path/to/webroot" preserving permissions
+Copy "/new/x/y/z/" over the network to "user@remote:/pre_existing/dir/" preserving the directory hierarchy
+Copy "src/prog.js" and "images/icon.jpg" to "/tmp/package/" keeping relative path names
+Copies all files like 'lib*.so' to '~/usr/gtest/lib/' directory.
+Copy current working directory to clipboard
+Copy the file foo.sh into /tmp of the docker container
+Copy local file "file" via ssh to remote "host" path "/directory/"
+Counts all files in a current folder and in subfolders one-level lower, and sort folder list by number of files within.
+Count all the lines of all '*.c' files in current directory recursively
+Count files in $DIR_TO_CLEAN that are older than $DAYS_TO_SAVE days
+Counts lines in file 'filename' ignoring empty lines and lines with spaces only.
+Counts lines of 'command' output.
+Counts number of *.php files in a current folder and subfolders.
+Count the number of areas that differ in "file1" and "file2" with 0 lines of unified context
+Count the number of equal lines in "file1.txt" and "file2.txt"
+Count the number of files named `file1'
+Count number of lines in all files matching "*R1*.fastq.gz"
+Count the number of the regular files residing under and below ./randfiles/
+Count the number of regular files with case insensitive name pattern $srchfor under 'teste2' directory tree
+Counts total number of lines in a git repository.
+Create 1000 files each file having a number from 1 to 1000 named "file000" to "file999"
+create a backup of all the files in the current folder to the floppy and save the file list in the file /tmp/BACKUP.LOG
+create a compressed archive "compressFileName.tar.gz" with verbose output
+create a compressed archive excluding files matching a pattern
+create a compressed archive of a target directory excluding '<dir1>' and '<dir2>'
+Create a local SSH tunnel from "localhost" port 16379 to "localhost" port 6379 using key "keyfile.rsa" and disables the interactive shell
+Create a sorted unique list of new or modified files comparing "old/" and "new/"
+Create a ssh key and store it in the file ~/.ssh/apache-rsync
+Create a symbolic link named "$1/link" to the current working directory
+Create a symbolic link named "/lib/libc.so.0" to "/lib/libc.so.6"
+create a symbolic link named "/usr/lib/jvm/default-java" to file "/usr/lib/jvm/java-7-oracle"
+Create a symbolic link named "~/bin/subl" to "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl"
+Create a symbolc link in the current directory to "target"
+Create a symolic link in "/usr/local/bin/" to "/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl"
+Create all directories in the path specified by variable $tempWork
+Create directory dir2
+Create symbolic links in the current directory for all files located in directory "/path/with/files" with a name containing "txt"
+Creates temporary directory in '/tmp/' folder and saves path to it in 'my_tmp_dir' variable.
+Creates temporary file in a current folder and saves path to it in 'f' variable.
+Creates temporary file in a TMPDIR folder or /tmp folder if TMPDIR doesn`t defined, with file name like current shell name and '-XXXXX'-formatted suffix, and saves created path to the 'tempFile' variable.
+Creates temporary file, replacing XXXXXXXXXXXXXXXXXXXXXXX with equal length suffix.
+Creates temporary folder, and saves current folder path   joined with created temporary folder path in 'tdir' variable.
+Delete all directories in minimum 2 levels down the root directory
+Delete all files/directories older than 48 hours in /path/to/files* paths
+Delete all files/directories under current directory tree with '.$1' extension where $1 expands as the first positional parameter
+Delete all files/directories with node number $inum under current directory tree
+Delete all the files found in the current directory tree whose names begin with "heapdump"
+Delete all the files found in the current directory tree whose names begin with "heapdump"
+Delete all files named "filename" in the current directory tree, except those with paths ending in "/myfolder/filename"
+delete all the text files in the current folder
+delete all the tmp files ( files with the extension tmp ) in the /tmp folder. Print0 is used to display all those files which have newline in their names or files whose name is only spaces.
+delete all the trace files (".trc") from the folder $DBA/$ORACLE_SID/bdump/ which have not been accessed in the last 7*24 hours
+Delete the commands 1006 through 1008 from history
+Delete history entry at offset, defined in first argument of executed script
+delete what was typed in the command line and run "pwd" when button "\e[24~"
+Display 'file.txt' all occurrences of "foo" replaced by "bar", letting the user interactively page through the result.
+display a long listing of all the directories in the current folder
+Display a long listing of all the files/directories under current directory tree that are newer than the file 'Nov' by modification time
+display a long listing of all the files in the current folder which are bigger than 10KB
+display a long listing of all the files that begin with the name "Metallica" in the entire file system
+display a long listing of all images with the name "articles" in the current folder
+display a long listing of all images with the name "articles" in the current folder ( print0 is used to preserve file names with new line in their name )
+display a long listing of all the regular/normal files in the current folder along with their md5sum
+display a long listing of all the regular/normal files in the current folder along with their md5sum
+display a long listing of all the xls or csv files in the entire file system
+display a long listing of all the xls or csv files in the entire file system
+display all the configuration files in "/etc" folder along with their last access and modified timestamps
+display all the files in the current folder and do not search in sub directories and move them to the directory /directory1/directory2.
+display all the files  in the current folder excluding the current folder and do not search in the sub directories
+display all files in current folder excluding text files
+display all the files in the current folder which contains form feed (^L) and does not contain NULL
+display all the files in the current folder which hare in the sub directory trees of the folders which begin with the word "kt" followed by a digit
+display all files in the current folder which start with met
+display all the files in the file system which are present in nfs system
+display all the files in the folders /etc /srv excluding the paths /etc/mtab and  /srv/tftp/pxelinux.cfg
+display all the files in the folder /home which do not belong to the group test
+display all the files in the folder /home which do not belong to the group test
+display all the files in the folder /home which have the setuid bit enabled
+display all the files in the usr folder and those that are in the path local
+display all the html files in the current folder excluding search in the paths ./foo, ./bar.
+display all the log files in the folder /var/log, print0 is used to handle files with only spaces in their names or which have newlines in their names
+display all the regular files in the current folder that are less than 10KB
+display all the regular/normal files in current folder which have been modified exactly 60 minutes before
+display all regular files in current folder which have spaces in their name
+display all the normal/regular files in the directory FOLDER1
+display all the regular files in the folder "$(FOLDER)" which are modified in the last $(RETENTION)*24 hours and excluding hidden files
+display all the regular/normal files in the folder /path/ which have not been modified today ( from day start ie, 00:00 )
+display all sqlite files in the current directory along with their timestamp
+display all the text files and hidden files in the home folder
+display all the text files in the temp folder
+display the contents of  all the regular files in a folder in the sorted order of their depth
+(Linux specific) Display current running kernel's compile-time config file.
+Display differences between directories dir1 and dir2.
+Display differences between directories dir1 and dir2.
+display files ending with ".ext" in current folder which are present in the file "foo"
+Display human-readable file type description of utf8.txt
+Display infinite scroll of random ASCII art
+Display infinite scroll of random ASCII art
+display list of all the regular/normal files in the home folder which are bigger than 512 kb
+display list of all the regular/normal files in the home folder which are exactly 6579 bytes
+display long listing of all the text files in the current folder and then execute the script myScript.sh by passing the output of previous exec as input
+display the number of lines in all the ".c" files in the current folder
+display the number of lines in all the ".c" files in the current folder
+display the number of lines in all the ".c" files in the current folder
+display the number of lines in all the files in the current folder
+display the number of lines in all the files in the current folder
+Display permissions, user, group, and full path for each file in the current directory tree
+Display the sizes and filepaths of all files/directories with '.undo' extension under current directory tree
+Display total apparent size of a file
+Download 10 web pages "http://example.com/?page${i}.html" at most 2 at a time with "${i}" ranging from 1 to 10
+download content from "http://127.0.0.1:8000" and output to "index.html"
+download contents from "https://www.npmjs.com/install.sh" and execute
+Dump "FILENAME" as 2 byte wide hexadecimal numbers
+Dump a MySQL database over a compressed SSH tunnel and use it as input to mysql
+Dump the character output of 'echo `echo "Ho ho ho"`'
+Enables shell option 'autocd'.
+Erase user's cron jobs and add one cron job to run "script" every minute.
+exclude ./dirtoexclude, using yui compress all file under currect folder
+excute script makeallsizes with all '*.jpg' file under originals directory.
+Execute "1" and write standard output and error to standard output and file "${LOG_FILE}"
+Execute "chown -R ask:ask /www/askapache.com" in the background on server "askapache" with a niceness of 19
+Execute "ls" every 2 seconds
+Execute "myscript.rb" with the first argument as the current host name and the second "file.txt"
+Execute "myscript.rb" with the first argument as the current host name and the second "file.txt"
+Execute find with "$@" arguments
+Export full path of command "git" to variable "git"
+extract "backup.tar.gz" with verbose output
+extract /path/to/my_archive.tar.xz to /path/to/extract and preserve permissions.
+Extract the contents of "Input.txt.gz", list the unique first comma separated field prefixed by the number of occurrences
+File 'save_pid.txt' contains a process ID, instantly kill this process with SIGKILL signal.
+Filters out all comments from the output of the command "crontab -u $user -l" ignoring errors
+Filters out all comment lines(lines beginning with a '#') from /etc/launchd.conf and pipes the output to launchctl.
+Find *.NEF files under current directory and take only the filename without extension and run other commands on this    file name.
+Find *2011* files and grep for the string 'From: Ralph' in those files
+Find .rmv files in the current directory recursively
+find all the ".mov" files in the current folder and give it as an input to the myffmpeg.sh script file
+Find all "G*.html" files modified more than 7 days ago in the current directory tree and pass them as arguments to script /path/to/script_7zipi
+Find all $1 files/directories under current directory and enter into the parent directory of the first one found
+Find all *.[ch] files under current directory
+Find all *.c files under and below the current directory that contain "wait_event_interruptible"
+Find all *.c files under and below the current directory that contain "wait_event_interruptible"
+Find all *.c files under and below the current directory that contain "wait_event_interruptible"
+Find all *.c files under and below the current directory that contain "wait_event_interruptible"
+Find all *.cgi (case insensitive) files/directories under current directory and change their permission to 755
+Find all *.cgi files/directories under current directory and change their permission to 755
+find all  *.csv files which  modify within last 2 days in /home directory then zip ( archive )-
+Find all *.jpg files under current directory and print only unique names
+Find all *.jpg files under current directory and print only unique names
+Find all *.mov (case insensitive) files under current directory and list their paths with their names
+Find all *.php files under current directory and change their permission to 640
+Find all *.py files under and below the current directory and search them for "xrange"
+Find all *.py files under current directory and run 'perl script.pl' with the file paths as arguments
+Find all *.rpm files/directories under current directory
+Find all *.srt files under directory named 'working' and show the first one found
+Find all *.txt files/directories under current directory
+Find all *.txt files/directories under current directory
+Find all *.txt files/directories under current directory
+Find all *.txt files under current directory, change their permission to 666 and copy them to /dst/ directory
+Find all *.xml.bz2 files under current directory and run the command find_graph with -build_graph, $i.graph and $i as it's arguments where $i is expanded to each file path
+Find all *shp* directories under current directory and move their contents to ../shp_all/
+Find all *text files/directories under current directory
+Find all *~ files/directories under dir and  print an rm command for each of them for deletion
+Find all .c and .C files in the current directory tree that contain "main(" and copy them to directory test1/
+Find all .php files starting from the root directory /
+Find all .txt files in current  directory and rename with  .html .
+Find all .zip files in the current directory tree
+Find all .zip files in the current directory tree and unzip them
+Find all 400 permission files under /data directory and change their permission to 755
+Find all 755 permission regular files under current directory tree
+Find all C source code files from the current directory tree that contain "keyword" in their pathnames, ignoring the case
+Find all dir* files/directories under parent
+Find all directories in /path/to/dir/ without going into sub-directories
+Find all directories in /var/www/html/zip/data/*/*/*/*/* that are older than 90 days and print only unique paths
+find all the directories in the different folders excluding search in the sub directories and create these folders in the current directory
+find all the directories in the home folder do not search in sub directories
+Find all directories recursively starting from / and count them
+Find all directories recursively starting from / and skipping the contents of /proc/, and count them
+find all the directories starting with the name "someNamePrefix" which have not been modified in the last 10 days and force delete them
+Find all directories under '.cache/chromium/Default/Cache' that are bigger than 100 MB in size excluding single letter directory names
+Find all directories under /home/username/tmp and set their permission to 770
+Find all directories under current directory and set their permission to 775
+Find all directories under current directory and set their permission to 775
+Find all directories under htdocs directory and set their permission to 775
+find all the directories with the name "DIRNAME" in the current folder and force delete them
+find all directories with the name "lib64" in the usr folder and replace space with ':'
+Find all files/directories containing the case insensitive string something' in their names under current directory tree
+Find all files/directories greater than 100MB and print their list along with their size in /root/big.txt file
+Find all files/directories in all paths expanded by the glob pattern *
+Find all files/directories in directories/files taken from the glob pattern '/folder/path/*' recursively that have not been modified in the last 2 hours and delete them
+Find all files/directories named 'document' in the entire filesystem
+Find all files/directories named 'filename' that belong to user 'username' and group 'groupname' in the entire filesystem
+Find all files/directories named orm.properties in entire file system
+Find all files/directories that are owned by user 'dave' under current user's home directory tree
+Find all files/directories that contain the string literal '$VERSION' in their names under current directory tree
+Find all files/directories under /home/baumerf/public_html/ that were modified less than 60 minutes ago excluding *.log files/directories
+Find all files/directories under /non-existent/directory directory with ~/bin/find
+Find all files/directories under /var/www/some/subset and change their owner and group to www-data
+Find all files/directories under current directory and count the number of lines for the output
+find all files and directories under the current directory and display the blocksize and the quoted filename, using the stat command
+Find all files/directories under current directory and print them twice in each line
+Find all files/directories under  current directory and rename them by replacing all blank spaces with _ in their paths
+Find all files/directories under current directory tree that belong to user 'john'
+Find all files/directories under current directory tree that contain '1' or 'k' in their names
+Find all files/directories under current directory tree whose paths match the regex 'filename-regex.\*\.html'
+Find all files/directories under mnt/naspath without descending into .snapshot directory, calculate the total size and redirect the result to /tmp/size.log file
+Find all files/directories with case insensitive name pattern $TARGET that are located in minimum 10 level down the current directory
+find all the files from root folder which have nogroup or noname and dispaly their details.
+Find all files in /var/www/html/zip/data/*/*/*/*/* that are older than 90 days
+Find all files in /var/www/html/zip/data/*/*/*/*/* that are older than 90 days and print only unique parent directory paths
+find all the files in the current directory ending with ".i"
+find all the files in current directory of size greater than 10MB and less than 20 MB.
+find all files in the current directory that are less than 1 byte size
+Find all files in the current directory tree that are not newer than some_file
+find all files in current folder which are bigger than 1MB
+find all the files in the current folder which are bigger than 1MB
+find all files in current folder which are bigger than 270MB and less than 300MB
+find all the files in the current folder which are readable
+find all the files in current folder which end with ".bak" or ".backup" which have not been accessed in the last 30 days and delete the files if they exist
+find all the files in the entire file system that have been changed exactly  60 days  and display ten files
+find all the files  in the entire file system which belong to the user with the uid 1005 and discard all the errors
+find all files in the folder /path/to/dir which have been modified between two dates
+find all the files in the folder Musica and display them in a single line null separated
+find all files in home folder which have been modified exactly 1 day before
+Find all files named "test2" in the current directory
+Find all files named 'Makefile' in the /usr/ports directory tree and count the number of lines in them beginning with USE_RC_SUBR
+Find all files named 'aaa.txt' under current directory tree and display their contents
+find all the files that are modified in the last 1 day
+Find all files that are set group ID to 10
+find all the files that have been modified exactly 1 day ago
+find all the files that have been modified in exactly 7*24 hours ago
+find all the files that have been modified in the last 24 hours
+find all the files that have been modified on a specific day and copy them to another directory
+Find all files that belong to group developer
+Find all files under /home/username/public_html/sites/default/files and set their permission to 660
+Find all files under /path/to/Dir and set their permission to 644
+Find all files under /path/to/dir and change their permission to 644
+Find all files under /path/to/dir that were modified less than 7 days ago and show only first several lines of output
+Find all files under /path/you/need, calculate their md5sums and redirect the results to checksums.md5
+Find all files under and below the current working directory with the word California in the file (case insensitive), and count the number of lines in the output
+Find all files under and below the current working directory with the word California in the file, and count the number of lines in the output
+Find all files under and below the current working directory with the word California in the file, and count the number of lines in the output
+Find all files under current directory and set their permission to 775
+Find all files under current directory and set their permission to 775
+Find all files under the current directory that are not the same file as "/home/nez/file.txt"
+Find all files under current directory that match the case insensitive regex .\|./.git and replace (all occurrences) the text matching the case insensitive regex expanded by $1 with $upper2 in these files
+Find all files under current directory whose file type description contains "image", display the paths to files and file type descriptions.
+Find all files under directory tree /path/to/dir whose permissions are not 644
+Find all files under directory tree /path/to/dir whose permissions are not 644
+Find all files under foldername directory and set their permission to 644
+Find all the files which are changed in last 1 hour in entire file system and show a few lines of output from the beginning
+Find all files which  begin with 'a' or 'b' from current directory downwards and print them.
+Find all files which belong to user lal and change their ownership to ravi
+Find all file which have more the 2 hard link
+Find all files whose names begin with 'Makefile' at the /usr/ports directory tree's level 3 and count the number of lines with NOPORTDOCS or NOPORTEXAMPLES in them.
+Find all files whose names begin with 'Makefile' in the /usr/ports directory tree and count the number of lines in them containing ^M
+Find all files whose name or type description includes "text", display only paths to files.
+Find all files with the name "MyProgram.c" in the current directory and all of it's sub-directories.
+Find all filenames ending with .c in the /usr directory tree
+Find all filename.* files/directories under /root/directory/to/search
+Find all image.pdf files/directories under ./polkadots with null character as the delimiter
+find all java files in the current folder and search for the pattern REGEX
+find all the jpg images in the folder /path/to/files which have been modified after after the file "timestamp" and convert them into pdf.
+find all js files which path does not contain ./node_modules/* nor './vendor/*"
+find all the links in the directory students and print them. Do not display any errors.
+find all the links that have been modified on a specific day and copy them to another directory
+Finds all the log* files recursively in /myDir that are more than 7 days older and compresses them.
+Find all of the character devices on the system
+find all of the files that are readable
+Find all orm* files/directories under current directory
+Find all pdf files in /path and search for "your pattern" in the converted text output and print the paths to the matching files
+find all the pdf files in current folder and create a tar ball of all these files
+Find all pdf files under /dir/containing/unsigned with null character as the delimiter
+find all the php files in current folder using regular expressions
+Finds all php processes running in system.
+find all png files in the current folder
+find all readable files
+Find all regular files in the current directory tree that do not contain a whitespace
+Find all regular files newer than '/tmp/$$' (where $$ expands to current process id) under '/tmefndr/oravl01' directory tree
+Find all the regular files under '/your/dir' directory tree which are bigger than 5 MB and display them in decreasing order of their sizes
+Find all regular files under and below dir/ and change their names from UTF8 to the ASCII/TRANSLIT encoding
+Find all regular files whose names contain "@" in directory tree ~/$folder
+Find all regular files whose names contain "@" in directory tree ~/$folder
+Find all subdirectories of the current directory except hidden ones
+Find all symbolic links under '/proc/$pid/fd' directory tree with name pattern '$save_path/sess_\*' and update their timestamps
+find all symbolic links under /usr
+Find all symlinks under /path/to/dir and replace them with the actual files they are pointing at
+find all the text files in the current folder expect those which are in the path "sk"
+find all the text files in the folder /tmp/1 and display only those files which have spaces in their names
+Find all top-level files in the current folder but ones with name like '*Music*' to the 'dest/' folder.
+Find apparent size of a target directory
+Find command will display top 10 Big files from current directory .
+Find the core files and  remove them
+Find directories in /home/vmail that match pathname "*/*/Maildir/.LearnAsSpam/new", and move them to folder .Junk/new
+find directory which name is Cookbook under /users/al
+Find files/directories under current directory that matches the regex /projects/insanewebproject[^/]*$  in their paths
+Find files/directories under current directory without descending into it
+Find files/directories under current directory without descending into it
+Find files changed in the last 1 day
+find files changed in the last 1 day
+Find files containing `blah' in their names modified less than 2 days ago, case insensitive
+Find files in two different directories (esofthub and esoft) having the "test" string and list them
+FInd files in current directory and grep text and html files - but not index.html and report things that contain the word 'elevator' in four or more lines
+Find the files in the current directory that match pattern '*.ISOLATE.quantifier.txt' and move them to folder ISOLATE/
+Find files in the current directory tree whose pathnames contain "sub"
+Find files named "blabla" in the current directory tree and print the number of lines in each of them
+Find files on the system created during the last 50 days
+Find files on the system modified more than 90 minutes ago
+Find files owned by no group
+Find files recursively with extension "ext"
+Find file size in bytes
+Find files that are orphaned
+Find files under [directory] that match 'pattern_to_INCLUDE' in their names without descending into directories that match 'pattern_to_exclude' and 'another_pattern_to_exclude', then search for 'pattern' in those files
+Find grub.conf files in entire file system discarding errors
+Find image files and move them to the pictures directory
+find the oldest normal file in the current directory
+find the oldest normal file in the current directory
+Finds recursively all folders in current folder which path not contains "NameToExclude" string and removes only ones without files and another folders within.
+Find regular files named "expression -or expression" under and below /dir/to/search/
+Finds shell options like 'checkjobs' with their state.
+Find SQL files with text `expression'
+Find the string 'joomla' case insensitively in all the php and html files under current directory tree and display the matched lines along with the file names and line numbers
+Find suspicious PHP files
+Find UTF-8 files with BOM
+Follow symbolic links for the full path of "lshw"
+Force create a hard link in "/usr/local/bin" to "findpdftext"
+Force create a hard link named "non_secret_file.txt" to "secret_file.txt"
+Force create a symbolic link named "currentDir" to "newDir" without dereferencing "currentDir"
+Force pseudo-terminal allocation to run "sudo <cmd>" on "remotehost"
+Format file "list-of-entries.txt" with no column delimiter
+From a script, output the name of the script itself, without containing directories.
+From a script, output the name of the script itself, without containing directories - from a shell, output the name of the shell.
+Gets a current job back to the foreground.
+Gets a job with defined number back to the foreground.
+get all files in a current directory modified in the last day
+Get current hosts's IPv4 address.
+Get directory listing of URL $1 and save them to variable 'header' by deleting '\r' characters
+Get from file 'File1.txt' strings starting with 'Q', extract only part of them following after '=' sign, and print which ones are not found in 'File2.txt'
+get year-month-day from date
+Gives the primary group of $USERNAME.
+Globally sets the maximum number of lines to held in window history as 10000.
+Globally sets the maximum number of lines to held in window history as 10000.
+Go to /tmp directory.
+Installs git and bash-completion packages.
+Join data in file1 containing one number per line with data in file2 containing a number and other information per line, keeping the same order as it is found in file1.
+Keep the last 3 components (directories) of $path
+kill group leader
+lines.txt contains a list of line numbers, one entry per line - output only these lines from text.txt omitting the rest of the file.
+list *.pdf, *.bmp and *.txt files under the /home/user/Desktop directory.
+List all *.txt files under current directory that contains the regex 'pattern'
+List all .jpg files in the home directory tree
+List all .jpg files in the home directory tree
+List all environment variables containing 'USER' in their name or value that would result in running a command with 'sudo env'.
+List all environment variables (name and value) whose name either equals PATH or starts with GOBIN
+List all files/directories under current directory
+List all files/directories under current directory
+List all files and folders in the current working directory
+List all files in the current directory tree that were last modified on the 3rd of March, 2010 or later
+List all files in the current directory tree that were last modified yesterday or later
+List all your files including everything in sub-directories
+List all files under the current working directory tree
+List all hidden regular files from the current directory separating them with zeroes
+List all regular files under current directory ensuring white space safety
+list all regular files which path is not dir1 or dir2
+list all regular files which path is not dir1 or dir2
+list all regular files which path is not dir1 or dir2
+list all samba files in /var/l* directory ( /var/lib or /var/log )
+List detailed information about all Jar files in the current directory tree
+List detailed information about all Jar files in the current directory tree
+List detailed information about all Jar files in the current directory tree
+List files in directory "one" that exist in directory "two"
+List the files matching 'my key phrase' either in their names or contents
+List files named "accepted_hits.bam" in the current directory tree prefixing their names with "somecommand"
+List files under current directory according to their size in descending order
+Lists installed packages from  'fedora' repository only.
+List non-hidden regular files in the current directory tree that were last modified more than 500 days ago
+List screen IDs
+list symbolic links under the directory "$directory"
+list txt files older than 5 days or html files of any age, null separated
+List the users having <groupname> as their secondary group.
+Locate all *.txt files in the current directory tree
+Log in as "middleuser" with key "./middle_id.pem" and forward port 22 on host "middle.example.org" to port 2222 on localhost
+Log into "ubuntu@ec2-XX-XXX-XXX-XXX.us-west-2.compute.amazonaws.com" using identity file "~/path/mykeypair.pem"
+Login in 'whatever.com' as user 'whoever' with X11 forwarding to enable GUI programs on remote to be run
+long list the detials of all the shell scripts in current directory
+Look for "testfile.txt" in the "/" directory and 1 level below
+Look for files in the current directory tree to which the group users have full access
+Make $WEEKS_TO_SAVE+1 directories named "weekly.N" where N ranges from 0 to "$WEEKS_TO_SAVE"
+Make a copy of the entire contents of dir1 in the Pictures directory located in the user's home directory.
+make a copy of file file1 named file2
+Make directories for each line in "folder_list.txt"
+Make directories to "x/p/q" as needed
+Make DNS lookup for hostname stackoverflow.com
+Mathematically sum all lines in "filename"
+Mathematically sum all lines in "filename"
+Merge already sorted files "*.txt" and split the result into files of at most 1000000 lines each with a numeric suffix and a prefix "output"
+Merge colon-separated information from standard input and file1.txt where the first field of both files matches, print unpairable lines from standard input, replace missing fields with "no-match", and output the second field from standard input and the second and third field from file1.txt
+Merge each line of standard input into a single comma separated line
+Mount "/dev/shm" using /etc/fstab entry
+Mount the "linprocfs" filesystem on "/proc"
+Mount remote "smbfs" filesystem "//username@server/share" on "/users/username/smb/share" as soft
+Move "file.txt" to docker container "$COUNTAINER_ID" in path "/var/lib/docker/aufs/mnt/$CONTAINER_ID/rootfs/root/file.txt"
+Move "phantomjs-1.8.1-linux-x86_64.tar.bz2" to "/usr/local/share/" directory
+Move all *.mp4 files from directory /foo/bar and its subdirectories to /some/path
+Move all *.mp4 files from directory /foo/bar and its subdirectories to /some/path
+Move all directories from the `sourceDir' directory tree to the `destDir' directory
+Move all directories from the `sourceDir' directory tree to the `destDir' directory
+Move all files listed in $i file to dir.$count directory
+Number each non-blank line of standard input
+Numberically sort content of file 'files', using for sorting part of second one of dash separated fields beginning from second letter.
+Numerically sort standard input by the second word of each line
+optimize all the png images in the current folder to level 5 and save the log to the file optipng.log
+Output the last slash-separated component of specified path, in this case "data_report_PD_import_script_ABF1_6"
+Pair side-by-side content of the 'file' and its side-mirrored content
+Pass "y" to all the prompts for the command "execute_command"
+Perform case insensitive search for *.gif files/directories under downloads directory
+Perform case-insensitive search for file `TeSt123.txt' on the system
+Prefix all files in the current directory with "unix_"
+prevents curl from returning error (23) Failed writing body when grepping for foo
+Print "*Checking Partition Permission* Hostname=$(hostname) LastChecked=" followed by the current date
+Print  "Cannot acquire lock - already locked by " followed by content of $lockfile file
+Print '111 22 3\n4 555 66\n' by replacing the spaces with tabs and '\n' with newlines
+Print a colon-separated list of all directories from the $root directory tree, except those matching pattern ".[a-z]*"
+Print a count of files and directories in the current directory tree
+Print a hex dump byte to byte of the output of "printf Aa"
+Print a list of all duplicate case insensitive file paths in the current directory tree
+Print a list of differing files
+Print a minimal set of differences between files in directories "a" and "b", ignore the first 3 lines of output, and print any line starting with "-" with the first character removed
+prints a number stored among text in $filename
+Print A record for domain 'domain.' from 'ns1.newnameserver' nameserver
+Print a sorted list of the extensions of the regular files from the current directory tree, skipping SVN directories
+prints absolute file paths for files in current directory
+Print absolute path of "YOUR_PATH"
+Print all distinct characters in input "He likes cats, really?"
+Print all filenames in /usr/src except for those that are of the form '*,v' or '.*,v'
+Print and recursively remove the alphabetically last directory in the current directory
+Print appended data in "file" and search for "my_pattern" without buffering
+Print argument "$1" "$number" times
+Print the average round trip time of 5 pings to "google.com" from OSX
+Prints calendar for a current month.
+Print the characters in $b that match with any character in $a without printing any whitespace in-between
+Print characters in variable "$a" that exist in variable "$b"
+Print common files of directory "one" and "two"
+Print the compressed size, uncompressed size, compression ratio, and uncompressed filename of "file.zip"
+Print the contents of "$FILE" starting from line 2
+Print content of 'a' file, showing all non-printing characters including TAB characters, and displaying $ at the end of each line.
+Print continuous characters '/' and '\' randomly from /dev/urandom
+Print the current directory
+Print the current directory
+Print the current directory
+Print current shell settings
+Print the date followed by the host name
+Prints directory where the executing script ($0) is located.
+Prints directory where the executing script ($0) is located.
+Print each character in "Hello" as a hexadecimal value
+Print every three lines of "file" as a comma separated line
+Print every file's type, name, and inode
+Print file name without the last two extensions assuming the file name doesn't contain any other dots.
+Print file name without the last two extensions assuming the file name doesn't contain any other dots.
+Print file type information of the "java" executable
+Print file type of the executable file of command "file"
+Print file type of the executable file of command "file"
+Print file type of the executable file of command "python"
+Print the first two bytes of "my_driver" in octal
+Print the first 20 of the most changed ".cs" files in git
+Prints full path of a 'cat.wav' file in a current folder.
+Print full path of command "gradle"
+Print the full path of executable "lshw"
+Print the grand total disk usage of all files listed in "files.txt"
+Prints groups list that user 'el' belongs to.
+Prints information about user $euids currently on machine and its processes, without printing header.
+Print last 10 commands in history with the first 7 characters removed
+Print the last line of "$file1" to the console and append to "$file2"
+Prints list of all libraries linked with binaries in '/bin/' and '/usr/bin/', with number of linkages for each library.
+Print the list of all regular files from the current directory tree that contain "confirm", case insensitive
+Print local SRV record of domain '_etcd-client._tcp.'
+Print nothing because 'MYVAR' string doesn`t match with '/[^/]+:' pattern
+Print numbered list of all third-level files under the current directory
+Print the number of lines for each *.txt file from the $DIR directory tree
+Prints path location of $BASH_SOURCE file.
+Print pathnames of all files in the current directory and below skipping directories named SCCS and files in them
+Print the percentage of packets lost of the 5 packets sent to "$host"
+Prints the PID, PGID and command name of the process with the name 'test' every second
+Print relative path of device of disk with UUID "b928a862-6b3c-45a8-82fe-8f1db2863be3"
+Print second field from semicolon-seprated line <line>.
+Print the second space separated fields from standard input
+Prints string "0 1 * * * /root/test.sh" to the terminal, and append it to file '/var/spool/cron/root'
+Prints strings with text "texthere" in all files recursively in a current folder.
+Print the terminal file of the users who are logged in with "admin" in their name
+Print the time of last boot
+Print timestamp as HH:MM:SS
+Prints total count all non-empty lines in files of a current folder.
+Print unique lines in "file1" compared to "file2" in the order they appear
+Print whether the sorted contents of "set1" and "set2" differ
+Print which files differ in "/tmp/dir1" and "/tmp/dir2" recursively
+prune all the files in the current directory, only current directory (.) is the output
+Quietly searches pattern in a given strings. Exits with zero status if any match is found, otherwise exits with non-zero.
+Read two bytes from "/dev/urandom" and print them as an unsigned integer
+Read a line from standard input into variable "ENTERED_PASSWORD" without echoing the input
+Read a line from standard input into variable "REPLY" with prompt "$1 ([y]es or [N]o): "
+Read a line from standard input into variable "foobar" and suppress showing user input
+Read a line from standard input into the variable "yn" using the first argument as the prompt ("$1 ")
+Read a line from standard input with a timeout of 10 seconds
+Read a line from standard input with prompt "Continue (y/n)?" and save response in variable "choice"
+Read a single line from standard input and save to variable "line"
+Read all *.txt file paths under /foo into a Bash array ($files)
+Read the first line of "$sh_lock_file" into variable "sh_lock_lastPID"
+Recursively archive "test/a/" to "test/dest" excluding "test/a/b/c/d"
+Recursively change owner and group of "/usr/local/rvm/gems/ruby-2.0.0-p481/" to the current user
+Recursively change the owner and group of "/workspace" and "775" to "your_user_name"
+Recursively change owner and group to "tomcat7" of "webapps", "temp", "logs", "work", and "conf"
+Recursively change the owner to "$USER" and group to "$GROUP" of "/var/log/cassandra"
+Recursively change the owner to "${JBOSS_USER}" of "$JBOSS_LOG_DIR"
+Recursively copy all ".txt" files to "user@remote.machine:/tmp/newdir/"
+Recursively copy directory "/path/to/data/myappdata" to "user@host:/remote/path/to/data/newdirname"
+Recursively copy directories "A" and "D" to directory "/path/to/target/directory" on host "anotherhost", connecting as ssh user matching current user on local host, via default TCP port for ssh (22).
+Recursively copies everything from '/source/path/*' to the '/destination/path/', preserving from overwriting existing files, and printing info message on each operation.
+recursively delete, without prompting, directories under /data/bin/test, that are older than 10 days and where the name starts with a number
+recursively delete, without prompting, directories under /data/bin/test, that are older than 10 days and where the name starts with a number
+Recursively finds all files and prints all strings with 'text-to-find-here' from that files.
+Recursively finds all files not like *.itp, *ane.gro, *.top in a current folder and removes them.
+Recursively finds all files with whole word "pattern" in a current folder, and precedes found string with its number in file.
+Recursively finds and compresses all files in a current folder.
+Recursively finds strings with"text string to search” in any file within the 'directory-path', following symlinks, and prints found strings with file names.
+Recursively from current folder searches only files that names match ".*xxx" pattern, ignores binary files and prints file name before every string that contains "my Text to grep".
+recursively look for files ending in either .py or .py.server
+recursively look for files ending in either .py or .py.server
+Recursively removes all empty folders from the X folder.
+Recursively removes all files like "(__pycache__|\.pyc|\.pyo$)" in a current folder.
+Recursively search for all files with names ending with "_test.rb", renaming them to end with "_spec.rb", using at most 4 concurrent processes.
+Recursively search for everything under the current directory, displaying human-readable file type description for each entry.
+Recursively set the file access control list of "app/cache" and "app/logs" to rwx for the current user and for user "www-data"
+Redirects content of extracted file to a pipe
+Remount "/mnt/mountpoint" with read and write permission
+Remount "rfs" filesystem "/dev/stl12" on "/system" with read and write permission
+Remount "yaffs2" filesystem "/dev/block/mtdblk4" to "/system" as read only
+Remount part of the file hierarchy from "olddir" to "newdir"
+Remove all *.txt files, except robots.txt, under the given directory modified more than 5 minutes ago
+Remove all *.txt files, except robots.txt, under the given directory modified more than 5 minutes ago
+Remove all .gz files in the current directory tree
+Remove all .mpg files in the /home/luser directory tree
+Remove all .mpg files in the /home/luser directory tree
+Remove all .mpg files in the /home/luser directory tree
+Remove all .mpg files in the /home/luser directory tree
+Remove all .mpg files in the /home/luser directory tree
+Remove all Thumbs.db (case insensitive)  files under temp/images directory
+Removes all empty folders under '/path/to/the/folder' path.
+Removes all empty folders under current path, aged between 'first' and 'last' timestamps.
+Remove empty directories
+Removes empty folder, and hides error message if one is not empty.
+Remove files whose names match regular expression '^.*/[A-Za-z]+-[0-9]+x[0-9]+\.[A-Za-z]+$' from the current directory tree
+Remove gitlab.site.org from root's known hosts file.
+Remove the last two components (directories) of $path
+removes last N lines from file.txt
+removes last N lines from file.txt
+Remove newlines from the output of "./series.bc" and pipe into "sed 's.\\..g'"
+Removes strings with pattern from file 'filename'.
+Remove symbolic links and get absolute path of "${the_stuff_you_test}" and save to variable "DIR_PATH"
+Renames all *.html files in a 'folder' directory to *.txt files.
+Rename all *.jpg files to *_LRG.jpg files under temp/large directory
+Rename files from the current directory tree to the ASCII standard
+Report available space on the file system containing /tmp in kilobytes.
+Reports count of characters in the value of ${FOO_NO_EXTERNAL_SPACE} variable as follows:  "length(FOO_NO_EXTERNAL_SPACE)==<counted number of characters>"
+Reports time consumed by command 'sleep 1' to the file time.txt together with command error output.
+Report total file systems disk usage.
+Return the depth of the current directory tree
+Reversibly sorts content of the '${TMP}/${SCRIPT_NAME}.kb' file, comparing human readable numbers in file strings.
+Reverse the text in $input by taking each 4 characters as each units and save the result in variable 'output'
+run command "cd /home/$USERNAME/$PROJECT; svn update" with a shell as user username2
+Run command "program" as the current user
+run command './bin/elasticsearch -d --default.path.conf=/etc/elasticsearch' as user elasticsearch
+Run the node expression "JSON.parse(process.argv[1]).foo" on the contents of "foobar.json"
+Runs programs and prints formatted summary of system resource usage.
+Runs programs and prints formatted summary of system resource usage.
+run programm "/home/oracle/database/runInstaller" as user oracle in background
+Run script $2 on remote host $1 using interpreter $INTERPRETER with pseudo-terminal allocation
+Run the sh "for" construct in a subshell (runs ./myscript.sh for each file whose name ends with .fasta in mydir) - the subshell is immune to SIGHUP signals sent to it, and the output is redirected to "output.txt".
+run somebashstatement with the filename as argument, for files recursively in /path that match 'pattern'
+Save the current user name and inode number of "/home" into bash array variable "var"
+Save the current user name in variable "myvariable"
+Save the first line of "foo.txt" to variable "bar"
+Save the full path of the current script into variable "THIS"
+Save the list of *.html files in the current directory tree to html_files.txt
+Save the list of directories modified a fortnight ago to `deploy.txt' removing the leading ./ from the file names
+Save the list of directories modified a fortnight ago to `deploy.txt' removing the leading ./ from the file names
+Search the /Path directory tree for files matching pattern "file_name*" and containing "bar" in their pathnames
+Search the /Path/bar* directories recursively for files matching pattern "file_name*"
+Search the /path/to/dir directory tree for .c files
+Search /tmp/ for files smaller than 100 bytes
+Search all .c files from the current directory tree for "keyword", ignoring the case
+search all the files in the current folder and assign them to a variable
+search all the files in the current folder using regex excluding those that are present in the folder test
+Search the current directory and directories below for .sql files
+Search the current directory for files whose names start with "messages." ignoring SVN and CVS files
+Search the current directory recursively for regular files last accessed less than 2 days ago
+Search the current directory recursively for regular files last changed 2 days ago
+Search the current directory recursively for regular files last changed more than 2 days ago
+Search the current directory recursively for regular files last modified less than 2 days ago
+Search the current directory tree for all image files
+Search the current directory tree for files and directories with permissions 775
+Search the current directory tree for PHP files changed less than 14 days ago
+Search the current directory tree for regular files omitting directory `omit-directory'
+Search the current directory tree for regular files omitting directory `omit-directory'
+Search the current directory tree for regular files omitting directory `omit-directory'
+Search the current directory tree for regular files omitting directory `omit-directory'
+Search the current directory tree for regular files that were changed $FTIME days ago
+Search the current directory tree for regular files whose names end in ".shtml" or ".css"
+Search the current directory tree for regular files whose names end in ".shtml" or ".css"
+Search the current directory tree for regular files whose names end in ".shtml" or ".css"
+Search the current directory tree for regular files whose names end in ".shtml" or ".css"
+Search decompressed "filename.gz" for case-insensitive "user-user"
+Search the directory given as variable $backuppath recursively for files that were last modified less than 10 days ago and save the list of them to file.list
+Search directory tree `MyApp.app' for directories whose name is 'Headers' and delete them in an optimized way
+Search directory tree `MyApp.app' for directories whose name is 'Headers' and delete them in an optimized way
+Search directory trees /tmp and /var/tmp for "testfile.txt"
+Search the entire file hierarchy for files ending in '.old' and delete them.
+Search the entire file hierarchy for files ending in '.old' and delete them.
+search the entire file system for the file "jan92.rpt"
+Search for $GROUP at the beginning of each line in /etc/group and print the last colon (':') separated entry with comma replaced with newlines
+Search for $SEARCH in all regular files under $DIR directory tree and display the number of bytes of the matched output
+Search for '“foobar”' in all files starting with '‘' and ending with '’' and contain '.' in their names in the entire filesystem and display only the matched files
+Search for 'It took' in all $srch1* (case insensitive) files under current directory and run the sed script 'N;s/(.*)\n(.*)/\2 \1/' on the output and redirect the final output to temp1 file
+Search for Subscription.java under current directory, and go to directory containing it.
+search for all C, C++, Header, JavaScript files in the folder /opt/chromium/src and exclude the search in the path "/.svn" and save the output list to CSRC.LST
+search for all the directories in the current folder and run the print command in the searched folder
+Search for all files with either "sitesearch" or "demo" in their path names
+Search for all files with either "sitesearch" or "demo" in their path names
+Search for all files with either "sitesearch" or "demo" in their path names
+search for all the php files in the folder "/home/mywebsite" which have been changed in the last 30*24 hours
+search for all the regular/normal files in the current folder and display only video/image files
+search for all the text files in the folder /home/calvin/ and save the output to  /tmp/search.log
+search for dbmsspool.sql file in the current folder
+Search for ERROR in all btree*.c files under current directory
+search for the file "program.c" in the entire file system and save the errors to the file errors.txt
+Search for files/directories with a case insensitive .txt extension in entire file system
+Search for files/directories with the case insensitive pattern anaconda.* in var/log directory
+Search for files/directories with the case insensitive pattern anaconda.* in var/log directory and create an archive (somefile.tar) of all the files found ensuring white space safety
+search for files named "WSFY321.c" in a case-insensitive manner
+search for the files which contain the word start in their name excluding search in ./proc, ./sys, ./run folders
+Search for filenames matching "android" in the current directory and number the output
+Search for hidden files non-recursively
+search for multiple files in the current folder
+Search for occurrences of string "main(" in the .c files from the current directory tree
+Search for occurrences of string "main(" in the .c files from the current directory tree
+Search for the string 'git' in all the files under current directory tree without traversing into '.git' folder and excluding files that have 'git' in their names
+search for the text file "file.txt" and display its parent directory
+Search the home directory for files accessed more than 10 days ago
+Search the home directory tree for regular files modified yesterday
+Search  in current directory downwards all files which  have not been accessed since last 7 days
+search in the current folder for the file "myletter.doc"
+Search recursively through /mydir, outputting only the base (leaf) name of each file, directory, symlink etc. without any containing directories, that is the part following the last slash.
+Search the regular files from directory tree 'directory_name' for "word" and print the names of the matched files
+Search the system for directories named "needle"
+searches through the /usr directory for the regular  file named 'Chapter1*'
+Search the xargstest/ directory recursively for files matching pattern 'file??'
+Send one ping request to host with local address in the 10.0.0.x range, with last number specified by variable "i", waiting 1 second for a reply, and output only lines containing "from" to standard output.
+Send SIGKILL signal to all processes using TCP port 8080, terminating them instantly.
+Send text "spawn daemon" and a newline character to the screen session
+set a crontab to create or update the timestamp of "washere1" in the current directory every minute.
+set alias "cleanup" for command 'rm -Rf `pwd`/{foo,bar,baz}'
+set alias "unsetvar" for command 'source /your/path/to/the/script/unsetvar'
+set alisa "12np" for command 'ssh mydomain\\stephencheng@userxyz@host.com'
+set alisa "py" for command "$EDITOR"
+Set timestamp of old_file.dat to specified timestamp.
+Set the variable "me" to the name of the running script.
+Set the variable "me" to the name of the running script, or shell, login shells have a hyphen appended to the beginning of the name, such as "-bash".
+set variable r to currently running kernel release, ie. 4.4.0-81-generic
+Show the date in default format for tomorrow + 2 days + 10 minutes
+Show the epoch in default date/time format
+Show the number of lines for each PHP file in the current directory tree
+Shows state of 'extglob' shell option.
+Shows status of a shell option 'compat31'.
+Silently download contents from https://raw.github.com/Homebrew/homebrew/go/install and show an error if failed, execute with ruby after the download is completed
+Silently read a line from standard input into variable "REPLY" without backslash escapes and using the prompt $'Press enter to continue...\n'
+Silently read a single character into variable "REPLY"
+sleep for 500 seconds
+Sort "," delimited lines in "file" by the first field preserving only unique lines
+Sort all directories under current directory placing the file with least modification time at first
+Sort and remove duplicate lines in the output of "finger"
+Split "INPUT_FILE_NAME" into files of at most 500 MiB each with a numeric suffix of length 4 and prefix "input.part."
+Split "list.txt" into files with at most 600 lines each
+Split file 'afile' into parts as of two lines per each and compress each part with 'bzip2'
+SSH into "localhost" with forced pseudo-terminal allocation, execute "$heredoc", and save the output to variable "REL_DIR"
+Start a VLC process with a dummy (headless) interface in the background, immune to SIGHUP (hangup) signals, to play all media files in mp3_directory from the user's home directory.
+Store N symbols of input into variable 'buffer'
+Symlinks all of package`s installed files into the Homebrew prefix with overwrite.
+unsafed rm all file which name start with '#'
+Unsets GNUPLOT_DRIVER_DIR variable.
+Unset (delete) all environment variables.
+Unsets all environment variables.
+Unsets all environment variables.
+Updates all software in a system, skipping packages that have a failed dependencies.
+Update the timestamp of '/tmp/$$' to the current month and day
+Update timestamps of all files (not directories) under current directory. Also works on older Unix systems with obsolete 'find' command.
+Update timestamps of all regular files (ie. excluding directories, symlinks, sockets, etc.) under /your/dir
+(GNU specific) Use 'top' to monitor the newest instance of ProgramName.
+(GNU specific) Use 'top' to monitor the newest instance of ProgramName.
+(GNU specific) Use 'top' to monitor the newest instance of ProgramName.
+(GNU specific) Use 'top' to monitor process 'a.out'
+Use the contents of compressed files "input1.txt.gz" and "input2.txt" as arguments to "command"
+Use metaflac to extract the artist field from myfile.flac, and set the variable ARTIST to the value of that field.
+(Linux specific) Use Midnight Commander's "view" mode to interactively display the current kernel's compile-time config file.
+Use the uncompressed contents of "blah.gz" as input to "some_command"
+Use the uncompressed contents of "blah.gz" as input to "some_command"
+Verbosely compresses all files on fifth and sixth depth level keeping original files in place.
+Write "error" to standard output
+Write "hello world" to the console and print number of bytes, symbols and strings in provided input.
+Write a random list of numbers to /tmp/lst and stdout.
+Write the common third space separated fields in "file1.sorted" and "file2.sorted" to "common_values.field"
+Write output and error of "update-client" to standard output and to "my.log"
+Write output of "command_that_writes_to_stdout" to standard output and as input to "command_that_reads_from_stdin"
+Write the standard output and error of "program.sh" to console and append to "log"
+Write the standard output and error of "someCommand" to the console and append it to "someFile"
